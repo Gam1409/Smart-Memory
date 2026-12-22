@@ -1,0 +1,12 @@
+{
+  "display_name": "Smart Memory · RU Scene 0.2.4",
+  "loading_order": 5,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "Senjin the Dragon <senjin@hatchling.org>",
+  "version": "1.8.3-ru.0.2.4",
+  "homePage": "https://github.com/Gam1409/Smart-Memory",
+  "generate_interceptor": "smartMemoryRuSceneTurn_v2"
+}

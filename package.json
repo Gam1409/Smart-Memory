@@ -1,0 +1,22 @@
+{
+  "name": "smart-memory",
+  "version": "1.8.3-ru.0.2.4",
+  "private": true,
+  "type": "module",
+  "description": "Smart Memory RU for SillyTavern",
+  "license": "AGPL-3.0-or-later",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node tests/run.mjs",
+    "test:backup": "node --experimental-vm-modules --test tests/backup.test.mjs tests/backup-store.test.mjs tests/backup-ui.test.mjs",
+    "test:memory": "node --experimental-vm-modules --test tests/runtime.test.mjs tests/ru-modes.test.mjs tests/flow-integration.test.mjs",
+    "test:transport": "node --experimental-vm-modules --test tests/network.test.mjs tests/transport.test.mjs"
+  },
+  "devDependencies": {
+    "jquery": "3.7.1",
+    "jsdom": "26.1.0",
+    "node-fetch": "3.3.2"
+  }
+}

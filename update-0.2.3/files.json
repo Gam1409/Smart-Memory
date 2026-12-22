@@ -1,0 +1,160 @@
+{
+  "version": "0.2.4",
+  "from": "0.2.3",
+  "base": "senjinthedragon/Smart-Memory",
+  "ref": "a7f6c8e67efb0442921d060e048b40fab00caa07",
+  "files": {
+    "arcs.js": {
+      "before": "219a2fc9661ffaadfd675ccf10d7a199fbb52705a4aaeccd342a93331a08418a",
+      "after": "219a2fc9661ffaadfd675ccf10d7a199fbb52705a4aaeccd342a93331a08418a"
+    },
+    "canon.js": {
+      "before": "0ca53e9a5a2514d128552bcf3243fc7c40649510411e7e195f915e2f2972ad29",
+      "after": "0ca53e9a5a2514d128552bcf3243fc7c40649510411e7e195f915e2f2972ad29"
+    },
+    "compaction.js": {
+      "before": "e847fbc8a7326ca3425d95a822ed4d1b0ee01d594dde5406e6f69c29c72851bb",
+      "after": "e847fbc8a7326ca3425d95a822ed4d1b0ee01d594dde5406e6f69c29c72851bb"
+    },
+    "constants.js": {
+      "before": "bd1368c11bba972ae6a30544a94d84ec929fa95ae42e3c6ed1a717b2eb3e3365",
+      "after": "bd1368c11bba972ae6a30544a94d84ec929fa95ae42e3c6ed1a717b2eb3e3365"
+    },
+    "continuity.js": {
+      "before": "a9fa1539203031c146c4d50de5ad5159fcfa114aba955fe3a669202d7bb76b1c",
+      "after": "a9fa1539203031c146c4d50de5ad5159fcfa114aba955fe3a669202d7bb76b1c"
+    },
+    "embeddings.js": {
+      "before": "4d719f6634bd4ed5405c04107b43998c766cfa3eeca60dd63e24b2454368882a",
+      "after": "4d719f6634bd4ed5405c04107b43998c766cfa3eeca60dd63e24b2454368882a"
+    },
+    "epistemic.js": {
+      "before": "65ed1ad2db8ce94c1ddf4fddcefc2f003ffd3bb3077b1b466d6055b1e28c798f",
+      "after": "65ed1ad2db8ce94c1ddf4fddcefc2f003ffd3bb3077b1b466d6055b1e28c798f"
+    },
+    "generate.js": {
+      "before": "95d1e41550152f9abfc229f1b659b8cb0e7e53adb83904b07bb86c87462b1243",
+      "after": "95d1e41550152f9abfc229f1b659b8cb0e7e53adb83904b07bb86c87462b1243"
+    },
+    "graph-migration.js": {
+      "before": "9bddcbc09c20f819793ef9799c288c44b1d345806ed57332cb42b0bdd96f77c8",
+      "after": "9bddcbc09c20f819793ef9799c288c44b1d345806ed57332cb42b0bdd96f77c8"
+    },
+    "index.js": {
+      "before": "7a3acad2f74be592c8ac1771d2c539f4829f9e33bdbb6b4da16f122bab7e2b77",
+      "after": "e71f18e6d4cbc53e0edffb8afe86bb48a5ef5458a8ec47263ebde1e4e5aa3c61"
+    },
+    "logging.js": {
+      "before": "9419c781bf525e269ad437947c722643884e4c67d5d907a08fe309140c7abf09",
+      "after": "9419c781bf525e269ad437947c722643884e4c67d5d907a08fe309140c7abf09"
+    },
+    "longterm.js": {
+      "before": "6d1be31a1ee514e8782a4a89eaef21e6de41a7e46170cf312fe05cb77530fe7e",
+      "after": "6d1be31a1ee514e8782a4a89eaef21e6de41a7e46170cf312fe05cb77530fe7e"
+    },
+    "macros.js": {
+      "before": "b4d832c36d7dd1d01416799946ef14b4ea49416e0e4bce7e9d35e9c51e996680",
+      "after": "b4d832c36d7dd1d01416799946ef14b4ea49416e0e4bce7e9d35e9c51e996680"
+    },
+    "manifest.json": {
+      "before": "937d1b30982e38fd2718e7b0cfdb9351a09d9fb31641ac9ec741ba3c9d4959ac",
+      "after": "0eef48468500bde8e763920013f84403627281c6555d7f6e43b8157b6fa8faff"
+    },
+    "memory-utils.js": {
+      "before": "fee4b9b0fbdc7a4277dbc479f845fbcd8d858edd1a294958f2acf85957d56514",
+      "after": "fee4b9b0fbdc7a4277dbc479f845fbcd8d858edd1a294958f2acf85957d56514"
+    },
+    "model-test.js": {
+      "before": "5be9cf01184ee67cdd19635e1a3066767aa62c1ae1b7a6a7c2b4d9ad7ae56aa1",
+      "after": "5be9cf01184ee67cdd19635e1a3066767aa62c1ae1b7a6a7c2b4d9ad7ae56aa1"
+    },
+    "parsers.js": {
+      "before": "d98fbe4b9addbe8e88016d769b57bc2e386cdd644d208630eed917bb85cda6c6",
+      "after": "d98fbe4b9addbe8e88016d769b57bc2e386cdd644d208630eed917bb85cda6c6"
+    },
+    "profiles.js": {
+      "before": "fedb36d2af93cbcee042c27cde7b76c7884bb4a989a7a689795cfa0f690a1ba2",
+      "after": "fedb36d2af93cbcee042c27cde7b76c7884bb4a989a7a689795cfa0f690a1ba2"
+    },
+    "prompts.js": {
+      "before": "dfc66e854f15f65030c3ca81a22e6cc49304e27f28f66799b9bdda8d5860f0a7",
+      "after": "dfc66e854f15f65030c3ca81a22e6cc49304e27f28f66799b9bdda8d5860f0a7"
+    },
+    "recap.js": {
+      "before": "928282032213a9eb9c4f9eda07e862decdca596c19dd50844555109cec04c5d3",
+      "after": "928282032213a9eb9c4f9eda07e862decdca596c19dd50844555109cec04c5d3"
+    },
+    "scenes.js": {
+      "before": "1b22b24463ae1214545fef9d3c0dd9f7fc3c6d3a2fd436fda1102d746b5a206e",
+      "after": "1b22b24463ae1214545fef9d3c0dd9f7fc3c6d3a2fd436fda1102d746b5a206e"
+    },
+    "session.js": {
+      "before": "17f39aef505540e0ab87cca071d5725a6df1e6b4617cc9354363e44fc6803934",
+      "after": "17f39aef505540e0ab87cca071d5725a6df1e6b4617cc9354363e44fc6803934"
+    },
+    "settings.html": {
+      "before": "46991fa6a09463fb6c96d59a03ff248a96ea919106e967acd5408945f38c7a46",
+      "after": "1dc5abdfdd04ff607080cb55e11402c121c8767a987084d81d432bf87058bfcb"
+    },
+    "settings.js": {
+      "before": "afa183800c9ce992e33124e46206d62b14fb0efa5254adfcd808b6ff016a12cf",
+      "after": "9694805c97c5581e7bd712ed2893328d575710789c3174c66736d7d980f5ffe5"
+    },
+    "similarity.js": {
+      "before": "aaa9d1cb464396590c994f8eee6995aa9c929593fe3cd92964423fdfcaf3bdb9",
+      "after": "aaa9d1cb464396590c994f8eee6995aa9c929593fe3cd92964423fdfcaf3bdb9"
+    },
+    "sm-ru/backup-store.js": {
+      "before": "be664469b8f9e0349efed1af124bab5986ed80150725938f79f2533e1f68f682",
+      "after": "be664469b8f9e0349efed1af124bab5986ed80150725938f79f2533e1f68f682"
+    },
+    "sm-ru/backup-ui.js": {
+      "before": "1a4e218a23d2dd25e5e62d730e4c4d676b97af2cdf0943580261708b4840bd5e",
+      "after": "ce29f177532e053068d51468d600e7d75e7a2cf8ce494442334143882a88ee3b"
+    },
+    "sm-ru/backup.js": {
+      "before": "b226c44ee9a692ed8a38d93c15c56e2be961dfc51554325a831be523ea5ede9c",
+      "after": "b226c44ee9a692ed8a38d93c15c56e2be961dfc51554325a831be523ea5ede9c"
+    },
+    "sm-ru/bridge.js": {
+      "before": "531b34f75e7acfa346fe642ea7cc40ff0c85ceced940a7a464311e9fa3f165d4",
+      "after": "531b34f75e7acfa346fe642ea7cc40ff0c85ceced940a7a464311e9fa3f165d4"
+    },
+    "sm-ru/engine.js": {
+      "before": "a2640db3184ba3196df767e44fd4628d636c6790a54fe95c49a9b987cdeccc26",
+      "after": "a2640db3184ba3196df767e44fd4628d636c6790a54fe95c49a9b987cdeccc26"
+    },
+    "sm-ru/memory.js": {
+      "before": "81277885dee30583be0a02875f1221a10211d7a3deac4e13afe714fcfc04ce8d",
+      "after": "81277885dee30583be0a02875f1221a10211d7a3deac4e13afe714fcfc04ce8d"
+    },
+    "sm-ru/priority.js": {
+      "before": "1aa3f36b8df04dcf72d0cab850132c7a847bceb06ac320fac2f32c7bf2ae6a62",
+      "after": "1aa3f36b8df04dcf72d0cab850132c7a847bceb06ac320fac2f32c7bf2ae6a62"
+    },
+    "sm-ru/transport.js": {
+      "before": "ea4d483a399ecdd3f408d0489e856ade2f1305af83343c87ae872a41bd247da9",
+      "after": "ea4d483a399ecdd3f408d0489e856ade2f1305af83343c87ae872a41bd247da9"
+    },
+    "state-ledger.js": {
+      "before": "6aae6b54cb48bd536c30284e95fedd08a44570910cbbe4c8bacd91b61b48c831",
+      "after": "97da95e5ed8aa52ba56b6fa5d466d724c9fa800634acfcbb98d7a551d6e673e7"
+    },
+    "style.css": {
+      "before": "e97f01451b5649d9e0c2b1ba0297df0cef710451f9ec6ee3cf9c6adb2fb747a2",
+      "after": "01a2f115985402c2c856cada5caf56e88feab728d0f0ebc41c314fd041d029d1"
+    },
+    "trim-stats.js": {
+      "before": "e23f8eb1371680236bcdbfbc861b28b3ded7e13b6f8f5ddbf322972c70678ade",
+      "after": "e23f8eb1371680236bcdbfbc861b28b3ded7e13b6f8f5ddbf322972c70678ade"
+    },
+    "ui.js": {
+      "before": "7d10eea7fb757b5c5c2c1a35c36bfdf8d2614b60c0959ed0431412d76c46afef",
+      "after": "a79e775f41aae3f2482d8557e0604c120b3d9e1f38920333f58cec02d5ea23cb"
+    },
+    "unified-inject.js": {
+      "before": "59fabc32a2cd242566d4cc2f602fd8e8f9e70011b4aa9a193ce9bcc241632624",
+      "after": "59fabc32a2cd242566d4cc2f602fd8e8f9e70011b4aa9a193ce9bcc241632624"
+    }
+  }
+}
